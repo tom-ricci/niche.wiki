@@ -1,4 +1,3 @@
-# Welcome to the niche wiki!
 ### Installation
 Add [my package](https://github.com/tom-ricci/niche/packages/763418) to your project.
 ### Usage
