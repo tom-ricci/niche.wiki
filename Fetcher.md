@@ -1,4 +1,4 @@
-# Fetcher is an ES6 module designed to make fetching JSON and text easier.
+## An ES6 module designed to make fetching JSON and text easier.
 ### Implementation:
 JSON:
 ```js
