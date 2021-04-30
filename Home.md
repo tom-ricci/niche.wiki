@@ -4,4 +4,4 @@
 ### Backend Usage:
 * `npm install dont-have-backend-yet-will-fill-in-when-i-do -S`
 
-You can check out feature-specific usage information in their respective pages~
+You can check out feature-specific usage information in their respective pages!
