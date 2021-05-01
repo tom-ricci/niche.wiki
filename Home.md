@@ -7,7 +7,7 @@ let niche = require('@tom-ricci/niche');
 ```
 Then, call niche:
 ```js
-niche.niche(/*the niece you want to use*/)
+niche(/*the niece you want to use*/)
 ```
 For example:
 ```js
