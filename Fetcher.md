@@ -4,6 +4,9 @@
 fetcher
 ```
 ### Arguments:
+```js
+[0|1, url]
+```
 `0|1`: The type of variable to return. `0` for JSON, `1` for text.
 
 `url`: The url to fetch the information from.
