@@ -1,19 +1,18 @@
 ## A module to make fetching text and JSON easier.
-### Implementation:
-JSON:
+### Niche:
 ```js
-import {fetchJSON} from 'https://niche.thomasricci.dev/fetcher.js'
+fetcher
 ```
-Text:
-```js
-import {fetchText} from 'https://niche.thomasricci.dev/fetcher.js'
-```
+### Arguments:
+`0|1`: The type of variable to return. `0` for JSON, `1` for text.
+
+`url`: The url to fetch the information from.
 ### Usage:
-JSON:
 ```js
-let json = fetchJSON(url)
+niche("fetcher", [0|1, url]);
 ```
-Text:
+### Example:
 ```js
-let text = fetchText(url)
+let data = niche("fetcher", [0, "./assets/data.json"]
 ```
+This example will use the [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) to get information from the `data.json` file in `./assets/`.
