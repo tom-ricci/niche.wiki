@@ -14,6 +14,8 @@ For example:
 let niche = require("@tom-ricci/niche");
 
 function getValues() {
-  let values = niche("fetcher", [0, "./assets/data.json"]);
+  niche("fetcher", [0, "./assets/data.json", function(data){
+    console.log(data);
+  }]);
 }
 ```
