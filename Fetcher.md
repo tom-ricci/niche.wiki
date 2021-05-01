@@ -13,6 +13,6 @@ niche("fetcher", [0|1, url]);
 ```
 ### Example:
 ```js
-let data = niche("fetcher", [0, "./assets/data.json"]
+let data = niche("fetcher", [0, "./assets/data.json"]);
 ```
 This example will use the [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) to store the information in `./assets/data.json` into the `data` Object.
