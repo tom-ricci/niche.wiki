@@ -1,4 +1,4 @@
-## An ES6 module designed to make fetching JSON and text easier.
+## A module to make fetching text and JSON easier.
 ### Implementation:
 JSON:
 ```js
